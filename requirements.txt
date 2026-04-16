@@ -1,0 +1,17 @@
+# Azure AI Foundry SDK
+azure-ai-projects>=2.0.0
+azure-identity
+
+# OpenTelemetry Tracing
+opentelemetry-sdk
+azure-core-tracing-opentelemetry
+azure-monitor-opentelemetry
+
+# Optional: console/local OTLP export
+opentelemetry-exporter-otlp
+
+# Environment management
+python-dotenv
+
+# Rich terminal output for demo
+rich
